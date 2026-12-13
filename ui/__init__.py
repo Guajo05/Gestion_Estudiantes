@@ -1,0 +1,1 @@
+"""Paquete de interfaz de usuario por consola."""

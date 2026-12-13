@@ -1,0 +1,47 @@
+# Sistema de Gestión de Estudiantes por Asignatura
+
+Aplicación de consola en Python que permite a un docente gestionar
+estudiantes, grupos y calificaciones, aplicando **POO** con herencia,
+polimorfismo, abstracción y encapsulamiento.
+
+## Requisitos
+
+- Python 3.10+
+
+## Ejecución
+
+```bash
+cd gestion_estudiantes
+python main.py
+```
+
+## Estructura del proyecto
+
+```
+gestion_estudiantes/
+├── main.py
+├── config.py
+├── models/       # Modelos del dominio (POO)
+├── services/     # Lógica de negocio y reportes
+├── ui/           # Interfaz de consola
+└── utils/        # Validaciones y formateo
+```
+
+## Funcionalidades
+
+1. Agregar asignaturas
+2. Agregar grupos a una asignatura
+3. Agregar estudiantes (presenciales o a distancia)
+4. Registrar calificaciones (exámenes y prácticas)
+5. Mostrar listado de calificaciones por grupo
+6. Calcular porcentaje de aprobados (nota ≥ 70)
+7. Cargar datos de ejemplo para probar rápidamente
+
+## Conceptos de POO aplicados
+
+- **Herencia**: `InPersonStudent` y `RemoteStudent` heredan de `Student`.
+- **Polimorfismo**: `calculate_final_grade()` y `display_info()` se
+  sobrescriben según la modalidad (60/40 vs 50/50).
+- **Abstracción**: `Student` es una clase abstracta (`ABC`).
+- **Encapsulamiento**: cada clase administra su propio estado.
+- **Modelo de respuesta**: `OperationResult(message, success, data)`.
